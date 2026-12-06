@@ -441,7 +441,6 @@
 ||ads-provider.com^
 ||ads-upload.gazprom-media.net^
 ||ads.bid^
-||ads.digitalcaramel.com^
 ||ads2.bid^
 ||adsafee.io^
 ||adsclick.ru^
@@ -956,3 +955,4 @@
 ||bggbbgbbg.ru^
 ||bggcdn.ru^
 ||bghost.ru^
+||bgkecb.com^
